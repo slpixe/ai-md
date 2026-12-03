@@ -12,7 +12,7 @@ importers:
         specifier: ^15.0.0
         version: 15.0.0
       glob:
-        specifier: ^14.0.0
+        specifier: ^14.0.7
         version: 14.0.7
       gpt-tokenizer:
         specifier: ^4.0.0

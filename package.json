@@ -69,7 +69,7 @@
   },
   "dependencies": {
     "commander": "^15.0.0",
-    "glob": "^14.0.0",
+    "glob": "^14.0.7",
     "gpt-tokenizer": "^4.0.0",
     "ignore": "^7.0.6",
     "isbinaryfile": "^6.0.0",
