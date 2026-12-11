@@ -22,7 +22,7 @@
   "engines": {
     "node": ">=22.0.0"
   },
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@11.29.1",
   "publishConfig": {
     "access": "public",
     "provenance": true
@@ -60,7 +60,7 @@
     "@vitest/coverage-v8": "^4.1.11",
     "eslint": "^10.9.0",
     "globals": "^17.11.0",
-    "jsr": "^0.14.3",
+    "jsr": "^0.16.0",
     "tsx": "^4.23.12",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "^8.67.0",
